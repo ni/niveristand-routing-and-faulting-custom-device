@@ -16,7 +16,7 @@ LabVIEW 2027
 
 ### Running the custom device
 
-- [VeriStand 2027 or later](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2027 and later are built on .NET Core)
+- [VeriStand 2027](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2027 is .NET Core based)
   - Includes [NI-SLSC](https://www.ni.com/en-us/support/downloads/drivers/download.ni-slsc.html)
 - [NI-SWITCH](https://www.ni.com/en-us/support/downloads/drivers/download.ni-switch.html) (if using the NI-SWITCH Custom Device)
 
@@ -27,7 +27,7 @@ LabVIEW 2027
 
 ### Developing or building from source
 
-- [LabVIEW 2027 or later](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
+- [LabVIEW 2027](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
 - [LabVIEW Real-Time Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-real-time-module.html)
 - `CDMessaging.lvlibp` from [Custom Device Message Library](https://github.com/ni/niveristand-custom-device-message-library)
 - `SLSCSwitchMessaging.lvlibp` from [Routing and Faulting Message Library](https://github.com/ni/niveristand-routing-and-faulting-message-library)
