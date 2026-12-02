@@ -16,7 +16,7 @@ LabVIEW 2024
 
 ### Running the custom device
 
-- [VeriStand 2024 to VeriStand 2026](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2024-2026 is built on .NET Framework)
+- [VeriStand 2024 to VeriStand 2026](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2024-2026 is .NET Framework based)
   - Includes [NI-SLSC](https://www.ni.com/en-us/support/downloads/drivers/download.ni-slsc.html)
 - [NI-SWITCH](https://www.ni.com/en-us/support/downloads/drivers/download.ni-switch.html) (if using the NI-SWITCH Custom Device)
 
