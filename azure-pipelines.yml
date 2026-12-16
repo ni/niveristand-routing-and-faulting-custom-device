@@ -206,18 +206,27 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Configuration(Linux) Release'
+        copyDependencies:
+            - source: 'Routing and Faulting/Linux_x64'
+              destination: 'Routing and Faulting/Linux_x64'
 
       - id: 'slsc_switch_configuration_release'
         projectLocation: 'Source/SLSC Switch/SLSC Switch Custom Device.lvproj'
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Configuration(Linux) Release'
+        copyDependencies:
+            - source: 'SLSC Switch/Linux_x64'
+              destination: 'SLSC Switch/Linux_x64'
 
       - id: 'ni_switch_configuration_release'
         projectLocation: 'Source/NI-SWITCH/NI-SWITCH Custom Device.lvproj'
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Configuration(Linux) Release'
+        copyDependencies:
+            - source: 'NI-SWITCH/Linux_x64'
+              destination: 'NI-SWITCH/Linux_x64'
       
     releaseVersion: '27.0.0'
     branch: $(BranchToBuild)
