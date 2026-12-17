@@ -233,4 +233,4 @@ stages:
     debugBuild: 'no'
     buildOutputLocation: 'Built'
     archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\routing_and_faulting_custom_device'
-    repoName: 'niveristand-routing-and-faulting-custom-device'
+    repoName: 'routing_and_faulting_custom_device'
